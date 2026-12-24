@@ -151,8 +151,9 @@ section.hero{padding-block:116px 40px;overflow:hidden;isolation:auto}
 .publication-authors{margin-top:18px}
 .publication-affiliation{margin-top:1px}
 .publication-venue{display:inline-flex;align-items:center;justify-content:center;margin:20px 0 0;padding:11px 28px;border:1.5px solid #fd084d;border-radius:12px;background:#380513;color:#fff;font-family:var(--heading);font-size:26px;font-weight:700;letter-spacing:.04em;line-height:1.25;box-shadow:0 8px 20px -10px rgba(56,5,19,.6)}
-.publication-venue+.hero-actions{margin-top:18px}
-@media (max-width:700px){.publication-authors,.publication-affiliation{font-size:18px}.publication-venue{margin-top:16px;padding:10px 24px;font-size:22px}.publication-venue+.hero-actions{margin-top:16px}}
+.publication-workshop{margin:10px 0 0;font-family:var(--heading);font-size:15px;font-weight:600;letter-spacing:.02em;line-height:1.3;color:var(--on-ink)}
+.publication-workshop+.hero-actions{margin-top:18px}
+@media (max-width:700px){.publication-authors,.publication-affiliation{font-size:18px}.publication-venue{margin-top:16px;padding:10px 24px;font-size:22px}.publication-workshop{margin-top:8px;font-size:14px}.publication-workshop+.hero-actions{margin-top:16px}}
 
 /* ---------- 6 · evidence ---------- */
 .evidence{padding-block:clamp(72px,9vw,120px)}
