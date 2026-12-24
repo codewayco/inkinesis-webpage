@@ -8,12 +8,12 @@ Prompt-to-Rig for Anime Characters with Garment Ownership, Held-Object Carriers,
 
 <p><a href="https://wacv.thecvf.com/"><img src="docs/media/wacv-2027.png" alt="WACV 2027" width="222"></a><br><b>Describe a character. Make it move.</b></p>
 
-![Paper](https://img.shields.io/badge/Paper-coming%20soon-lightgrey.svg)
+[![Paper](https://img.shields.io/badge/Paper-fd084d.svg)](https://openaccess.thecvf.com/content/WACV2027W/AINIME/html/Celiktenyildiz_Inkinesis_Prompt-to-Rig_for_Anime_Characters_with_Garment_Ownership_Held-Object_Carriers_WACVW_2027_paper.html)
 [![Project Website](https://img.shields.io/badge/Project%20Website-1769aa.svg)](https://codewayco.github.io/inkinesis-webpage/)
 [![Code](https://img.shields.io/badge/Code-1769aa.svg?logo=github&logoColor=white)](https://github.com/codewayco/Inkinesis)
 [![Apache-2.0](https://img.shields.io/badge/Apache--2.0-blue.svg)](LICENSE)
 [![Export: Inochi2D, Live2D](https://img.shields.io/badge/Export-Inochi2D%2C%20Live2D-6b4fbb.svg)](https://github.com/codewayco/Inkinesis/blob/main/docs/instructions/live2d_export.md)
-<!-- When the paper is published, replace the Paper badge with the arXiv link. -->
+<!-- When the IEEE Xplore version is published, its link can be added next to the Paper badge. -->
 
 </div>
 
