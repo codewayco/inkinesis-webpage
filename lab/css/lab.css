@@ -612,7 +612,7 @@ dialog::backdrop{background:rgba(5,4,8,.72);backdrop-filter:blur(8px)}
 .tally-bar i[data-tally-bar="on"]{background:#fd084d;box-shadow:0 0 12px #fd084d}
 
 /* Paper button: Codeway red until the manuscript is public, then switch the class to "light". */
-.btn.brand{background:#380513;color:#fff;border-color:#fd084d;box-shadow:0 8px 30px -10px rgba(253,8,77,.55)}
+.btn.brand{background:#fd084d;color:#fff;border-color:#fd084d;box-shadow:0 8px 30px -10px rgba(253,8,77,.55)}.btn.brand:not(:disabled):hover{background:#ff3a72;border-color:#ff3a72}
 .btn.brand:disabled{opacity:1;cursor:default}
 .btn.brand .soon{color:#ff8fa8;border-color:#ff8fa8;opacity:1}
 .btn.brand svg path[d^="M6 3h8"]{stroke:#fff}
